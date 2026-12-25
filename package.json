@@ -82,7 +82,7 @@
 	},
 	"dependencies": {
 		"@cloudflare/kv-asset-handler": "^0.2.0",
-		"axios": "^0.26.1",
+		"axios": "^0.36.0",
 		"azion-framework-adapter": "^0.2.0",
 		"dotenv": "^16.0.0",
 		"envfile": "^6.17.0",
